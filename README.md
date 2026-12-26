@@ -1,2 +1,2 @@
 # parsec-rompslomp
-nterne Nmbrs-Rompslomp-koppeling
+interne Nmbrs-Rompslomp-koppeling
